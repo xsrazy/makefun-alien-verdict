@@ -1,11 +1,11 @@
 """make.fun entry: One-Star Earth: An Alien's Verdict
 (u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1).
 
-Writes one original text -- a two-sentence one-star review of planet
-Earth filed by a disappointed alien tourist -- to
+Writes a single original text -- a two-sentence one-star review of
+planet Earth submitted by a let-down alien tourist -- to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), as bytes, with no
 trailing newline. Deterministic: no randomness, no clock, no network.
-Two runs are byte-identical.
+Repeated runs produce byte-identical output.
 
 Winner (179 chars, 2 sentences):
     "My room came with a complimentary pet that shed on everything,
@@ -34,10 +34,10 @@ actually log; 4. funny through understatement / deadpan, not shouting,
 exclamation marks or stacked insults; 5. within two sentences and
 closing on a verdict a real review site would publish):
 
-- Winner vs #2 (oxygen billed per breath): #2 is vivid and deadpan,
-  but its angle is already in the field (another entrant's title uses
-  complimentary oxygen), so head-to-head it risks reading as the same
-  joke. The winner's angle, a dog treated as a chargeable hotel
+- Winner vs #2 (oxygen billed per breath): #2 is vivid and deadpan
+  in delivery, but its angle is already in the field (another
+  entrant's title uses complimentary oxygen), so in a direct
+  comparison it risks reading as the same joke. The winner's angle, a dog treated as a chargeable hotel
   amenity, is fresh, and it stacks three concrete details of one
   grievance (shed, barked, billed as minibar) where #2 has one.
   Winner on criteria 2, 3 and 5.
@@ -85,11 +85,11 @@ closing on a verdict a real review site would publish):
   a logged grievance. The winner's grievance is specific, logged
   with details, and could not be a human's. Winner on 2 and 3.
 
-The winner is the only candidate where the alien framing (a pet as a
-complimentary, billable amenity), the single vivid grievance (shed,
-barked, minibar charge) and the review-site verdict ("One star;
-would not rebook, even for the view") are all present in two
-sentences, with no word spent on shouting or stacked insults.
+The winning entry is the sole candidate where the alien framing (a
+pet as a complimentary, billable amenity), the single vivid
+grievance (shed, barked, minibar charge) and the review-site verdict
+("One star; would not rebook, even for the view") all appear within
+two sentences, with no word spent on shouting or stacked insults.
 """
 
 import os
